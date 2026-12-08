@@ -1,0 +1,102 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "item_name",
+  "wbs",
+  "csi_code",
+  "uom",
+  "contract_qty",
+  "rate",
+  "amount",
+  "billed_qty",
+  "billed_amount",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_name",
+   "label": "Scope / Item",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "wbs",
+   "label": "WBS",
+   "fieldtype": "Link",
+   "options": "WBS",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "csi_code",
+   "label": "CSI Code",
+   "fieldtype": "Link",
+   "options": "CSI Code",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "uom",
+   "label": "UOM",
+   "fieldtype": "Link",
+   "options": "UOM",
+   "default": "Nos",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "contract_qty",
+   "label": "Contract Qty",
+   "fieldtype": "Float",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "rate",
+   "label": "Unit Rate",
+   "fieldtype": "Currency",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "amount",
+   "label": "Contract Amount",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "billed_qty",
+   "label": "Billed Qty",
+   "fieldtype": "Float",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billed_amount",
+   "label": "Billed Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 0,
+ "issingle": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "TDP Construction",
+ "name": "Subcontract Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

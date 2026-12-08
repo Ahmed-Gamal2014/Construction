@@ -1,0 +1,336 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "project",
+  "boq",
+  "boq_item_ref",
+  "boq_item_name",
+  "col_1",
+  "wbs",
+  "csi_code",
+  "uom",
+  "boq_qty",
+  "sec_lines",
+  "cost_lines",
+  "sec_cats",
+  "material_cost",
+  "labor_cost",
+  "equipment_cost",
+  "col_c2",
+  "subcontract_cost",
+  "overhead_cost",
+  "direct_cost_total",
+  "sec_sum",
+  "indirect_overhead_pct",
+  "indirect_overhead_amount",
+  "contingency_pct",
+  "contingency_amount",
+  "col_s2",
+  "total_estimated_cost",
+  "estimated_unit_cost",
+  "budget_amount",
+  "markup_pct",
+  "suggested_selling_rate",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "EST-.YYYY.-.#####",
+   "default": "EST-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "project",
+   "label": "Project",
+   "fieldtype": "Link",
+   "options": "Project",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "boq",
+   "label": "BOQ",
+   "fieldtype": "Link",
+   "options": "BOQ",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "boq_item_ref",
+   "label": "BOQ Item Ref",
+   "fieldtype": "Data",
+   "hidden": 1
+  },
+  {
+   "fieldname": "boq_item_name",
+   "label": "BOQ Item Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "col_1",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "wbs",
+   "label": "WBS",
+   "fieldtype": "Link",
+   "options": "WBS"
+  },
+  {
+   "fieldname": "csi_code",
+   "label": "CSI Code",
+   "fieldtype": "Link",
+   "options": "CSI Code"
+  },
+  {
+   "fieldname": "uom",
+   "label": "UOM",
+   "fieldtype": "Link",
+   "options": "UOM",
+   "default": "Nos"
+  },
+  {
+   "fieldname": "boq_qty",
+   "label": "BOQ Qty",
+   "fieldtype": "Float",
+   "reqd": 1,
+   "default": "1"
+  },
+  {
+   "fieldname": "sec_lines",
+   "label": "Resource & Cost Breakdown",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cost_lines",
+   "label": "Cost Lines",
+   "fieldtype": "Table",
+   "options": "BOQ Cost Estimate Line",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_cats",
+   "label": "Cost Category Totals",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "material_cost",
+   "label": "Material Cost",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "labor_cost",
+   "label": "Labor Cost",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "equipment_cost",
+   "label": "Equipment Cost",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_c2",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "subcontract_cost",
+   "label": "Subcontract Cost",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "overhead_cost",
+   "label": "Direct Overhead Cost",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "direct_cost_total",
+   "label": "Direct Cost Total",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec_sum",
+   "label": "Overhead, Contingency, Budget & Pricing",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "indirect_overhead_pct",
+   "label": "Indirect Overhead (%)",
+   "fieldtype": "Percent",
+   "default": "0"
+  },
+  {
+   "fieldname": "indirect_overhead_amount",
+   "label": "Indirect Overhead Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contingency_pct",
+   "label": "Contingency (%)",
+   "fieldtype": "Percent",
+   "default": "0"
+  },
+  {
+   "fieldname": "contingency_amount",
+   "label": "Contingency Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_s2",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_estimated_cost",
+   "label": "Total Estimated Cost",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "estimated_unit_cost",
+   "label": "Estimated Unit Cost",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "budget_amount",
+   "label": "Allocated Budget Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "markup_pct",
+   "label": "Markup (%)",
+   "fieldtype": "Percent",
+   "default": "15"
+  },
+  {
+   "fieldname": "suggested_selling_rate",
+   "label": "Suggested Selling Rate",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "label": "Amended From",
+   "fieldtype": "Link",
+   "options": "BOQ Item Cost Estimate",
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "issingle": 0,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tdp Construction",
+ "name": "BOQ Item Cost Estimate",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Projects Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Projects User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Quality Control Team",
+   "read": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 0,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 0
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "naming_series:",
+ "title_field": "boq_item_name",
+ "search_fields": "project,boq,wbs,csi_code"
+}

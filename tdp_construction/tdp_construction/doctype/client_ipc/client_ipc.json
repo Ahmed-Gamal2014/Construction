@@ -1,0 +1,310 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "ipc_no",
+  "company",
+  "project",
+  "boq",
+  "col_1",
+  "customer",
+  "posting_date",
+  "period_from",
+  "period_to",
+  "sales_invoice",
+  "sec_items",
+  "items",
+  "sec_calc",
+  "gross_previous_amount",
+  "gross_current_amount",
+  "gross_cumulative_amount",
+  "retention_pct",
+  "retention_amount",
+  "col_2",
+  "advance_recovery_pct",
+  "advance_recovery_amount",
+  "other_deductions",
+  "net_before_vat",
+  "vat_pct",
+  "vat_amount",
+  "net_payable_amount",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "IPC-.YYYY.-.#####",
+   "default": "IPC-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ipc_no",
+   "label": "IPC No.",
+   "fieldtype": "Int",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "default": "TDP",
+   "reqd": 1
+  },
+  {
+   "fieldname": "project",
+   "label": "Project",
+   "fieldtype": "Link",
+   "options": "Project",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "boq",
+   "label": "BOQ",
+   "fieldtype": "Link",
+   "options": "BOQ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "col_1",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "customer",
+   "label": "Client / Customer",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "posting_date",
+   "label": "Posting Date",
+   "fieldtype": "Date",
+   "default": "Today",
+   "reqd": 1
+  },
+  {
+   "fieldname": "period_from",
+   "label": "Period From",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "period_to",
+   "label": "Period To",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "sales_invoice",
+   "label": "Sales Invoice",
+   "fieldtype": "Link",
+   "options": "Sales Invoice",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sec_items",
+   "label": "IPC Work Done Breakdown",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "items",
+   "label": "Items",
+   "fieldtype": "Table",
+   "options": "Client IPC Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sec_calc",
+   "label": "Certificate Financial Summary (KSA VAT & Deductions)",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "gross_previous_amount",
+   "label": "Gross Previous Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "gross_current_amount",
+   "label": "Gross Current Amount",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "gross_cumulative_amount",
+   "label": "Gross Cumulative Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "retention_pct",
+   "label": "Retention (%)",
+   "fieldtype": "Percent",
+   "default": "10"
+  },
+  {
+   "fieldname": "retention_amount",
+   "label": "Retention Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "col_2",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "advance_recovery_pct",
+   "label": "Advance Recovery (%)",
+   "fieldtype": "Percent",
+   "default": "0"
+  },
+  {
+   "fieldname": "advance_recovery_amount",
+   "label": "Advance Recovery Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "other_deductions",
+   "label": "Other Deductions",
+   "fieldtype": "Currency",
+   "default": "0"
+  },
+  {
+   "fieldname": "net_before_vat",
+   "label": "Net Before VAT",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "vat_pct",
+   "label": "KSA VAT (%)",
+   "fieldtype": "Percent",
+   "default": "15"
+  },
+  {
+   "fieldname": "vat_amount",
+   "label": "VAT Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "net_payable_amount",
+   "label": "Net Payable Amount",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "label": "Amended From",
+   "fieldtype": "Link",
+   "options": "Client IPC",
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "issingle": 0,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "TDP Construction",
+ "name": "Client IPC",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Projects Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Projects User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Quality Control Team",
+   "read": 1,
+   "write": 0,
+   "create": 0,
+   "delete": 0,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 0
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "naming_series:",
+ "search_fields": "project,customer,boq"
+}

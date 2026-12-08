@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "wbs",
+  "csi_code",
+  "allocation_pct",
+  "allocated_qty",
+  "allocated_cost_budget",
+  "allocated_selling_value",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "wbs",
+   "label": "WBS",
+   "fieldtype": "Link",
+   "options": "WBS",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "csi_code",
+   "label": "CSI Code",
+   "fieldtype": "Link",
+   "options": "CSI Code",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "allocation_pct",
+   "label": "Allocation (%)",
+   "fieldtype": "Percent",
+   "default": "0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "allocated_qty",
+   "label": "Allocated Qty",
+   "fieldtype": "Float",
+   "default": "0",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "allocated_cost_budget",
+   "label": "Allocated Cost Budget",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "allocated_selling_value",
+   "label": "Allocated Selling Value",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Data"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 0,
+ "issingle": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tdp Construction",
+ "name": "BOQ WBS Allocation Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

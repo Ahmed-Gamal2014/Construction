@@ -1,0 +1,240 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "project",
+  "report_date",
+  "site_engineer",
+  "col_1",
+  "weather",
+  "temperature_c",
+  "safety_incidents",
+  "total_man_hours",
+  "sec_work",
+  "work_summary",
+  "safety_notes",
+  "sec_labor",
+  "labor_logs",
+  "sec_eq",
+  "equipment_logs",
+  "sec_mat",
+  "material_logs",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "SDR-.YYYY.-.#####",
+   "default": "SDR-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "project",
+   "label": "Project",
+   "fieldtype": "Link",
+   "options": "Project",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "report_date",
+   "label": "Report Date",
+   "fieldtype": "Date",
+   "default": "Today",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "site_engineer",
+   "label": "Site Engineer",
+   "fieldtype": "Link",
+   "options": "User",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "col_1",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "weather",
+   "label": "Weather",
+   "fieldtype": "Select",
+   "options": "Sunny\nHot\nDusty / Sandstorm\nCloudy\nRainy",
+   "default": "Sunny"
+  },
+  {
+   "fieldname": "temperature_c",
+   "label": "Temperature (\u00b0C)",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "safety_incidents",
+   "label": "Safety Incidents",
+   "fieldtype": "Int",
+   "default": "0"
+  },
+  {
+   "fieldname": "total_man_hours",
+   "label": "Total Man-Hours",
+   "fieldtype": "Float",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sec_work",
+   "label": "Work Progress & Safety",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "work_summary",
+   "label": "Work Progress Summary",
+   "fieldtype": "Small Text",
+   "reqd": 1
+  },
+  {
+   "fieldname": "safety_notes",
+   "label": "HSE / Safety Notes",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "sec_labor",
+   "label": "Labor Attendance",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "labor_logs",
+   "label": "Labor Logs",
+   "fieldtype": "Table",
+   "options": "Daily Report Labor"
+  },
+  {
+   "fieldname": "sec_eq",
+   "label": "Equipment Usage",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "equipment_logs",
+   "label": "Equipment Logs",
+   "fieldtype": "Table",
+   "options": "Daily Report Equipment"
+  },
+  {
+   "fieldname": "sec_mat",
+   "label": "Material Consumption",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "material_logs",
+   "label": "Material Logs",
+   "fieldtype": "Table",
+   "options": "Daily Report Material"
+  },
+  {
+   "fieldname": "amended_from",
+   "label": "Amended From",
+   "fieldtype": "Link",
+   "options": "Site Daily Report",
+   "read_only": 1,
+   "no_copy": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 1,
+ "issingle": 0,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "TDP Construction",
+ "name": "Site Daily Report",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Projects Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Projects User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Quality Control Team",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 1,
+   "cancel": 0,
+   "amend": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "naming_series:",
+ "search_fields": "project,report_date,site_engineer"
+}

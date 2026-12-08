@@ -1,0 +1,165 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "item_code",
+  "item_name",
+  "wbs",
+  "csi_code",
+  "cost_category",
+  "uom",
+  "qty",
+  "cost_rate",
+  "cost_amount",
+  "selling_rate",
+  "selling_amount",
+  "cost_estimate",
+  "budget_amount",
+  "actual_cost",
+  "budget_variance",
+  "billed_qty",
+  "billed_amount",
+  "progress_pct",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_code",
+   "label": "Item Code",
+   "fieldtype": "Link",
+   "options": "Item"
+  },
+  {
+   "fieldname": "item_name",
+   "label": "Item Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "wbs",
+   "label": "WBS",
+   "fieldtype": "Link",
+   "options": "WBS",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "csi_code",
+   "label": "CSI Code",
+   "fieldtype": "Link",
+   "options": "CSI Code"
+  },
+  {
+   "fieldname": "cost_category",
+   "label": "Cost Category",
+   "fieldtype": "Select",
+   "options": "Material\nLabor\nEquipment\nSubcontract\nOverhead",
+   "default": "Material"
+  },
+  {
+   "fieldname": "uom",
+   "label": "UOM",
+   "fieldtype": "Link",
+   "options": "UOM",
+   "default": "Nos",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "qty",
+   "label": "BOQ Qty",
+   "fieldtype": "Float",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "cost_rate",
+   "label": "Cost Rate",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "cost_amount",
+   "label": "Cost Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "selling_rate",
+   "label": "Selling Rate",
+   "fieldtype": "Currency",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "selling_amount",
+   "label": "Selling Amount",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "cost_estimate",
+   "label": "Cost Estimate",
+   "fieldtype": "Link",
+   "options": "BOQ Item Cost Estimate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "budget_amount",
+   "label": "Budget Amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "actual_cost",
+   "label": "Actual Cost",
+   "fieldtype": "Currency",
+   "default": "0"
+  },
+  {
+   "fieldname": "budget_variance",
+   "label": "Budget Variance",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billed_qty",
+   "label": "Billed Qty",
+   "fieldtype": "Float",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billed_amount",
+   "label": "Billed Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "progress_pct",
+   "label": "Progress %",
+   "fieldtype": "Percent",
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 0,
+ "issingle": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tdp Construction",
+ "name": "BOQ Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

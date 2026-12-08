@@ -1,0 +1,127 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "cost_category",
+  "csi_code",
+  "wbs",
+  "item_code",
+  "description",
+  "uom",
+  "basis",
+  "qty_per_unit",
+  "unit_cost",
+  "wastage_pct",
+  "effective_unit_cost",
+  "total_cost",
+  "notes"
+ ],
+ "fields": [
+  {
+   "fieldname": "cost_category",
+   "label": "Cost Category",
+   "fieldtype": "Select",
+   "options": "Material\nLabor\nEquipment\nSubcontract\nOverhead",
+   "default": "Material",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "csi_code",
+   "label": "CSI Code",
+   "fieldtype": "Link",
+   "options": "CSI Code"
+  },
+  {
+   "fieldname": "wbs",
+   "label": "WBS",
+   "fieldtype": "Link",
+   "options": "WBS"
+  },
+  {
+   "fieldname": "item_code",
+   "label": "Item Code",
+   "fieldtype": "Link",
+   "options": "Item"
+  },
+  {
+   "fieldname": "description",
+   "label": "Cost Item / Resource",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "uom",
+   "label": "UOM",
+   "fieldtype": "Link",
+   "options": "UOM",
+   "default": "Nos",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "basis",
+   "label": "Basis",
+   "fieldtype": "Select",
+   "options": "Per BOQ Unit\nLump Sum / Total",
+   "default": "Per BOQ Unit",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "qty_per_unit",
+   "label": "Qty / Factor",
+   "fieldtype": "Float",
+   "default": "1",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "unit_cost",
+   "label": "Unit Cost (SAR)",
+   "fieldtype": "Currency",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "wastage_pct",
+   "label": "Wastage (%)",
+   "fieldtype": "Percent",
+   "default": "0"
+  },
+  {
+   "fieldname": "effective_unit_cost",
+   "label": "Cost / BOQ Unit",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_cost",
+   "label": "Total Cost",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Data"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 0,
+ "issingle": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Tdp Construction",
+ "name": "BOQ Cost Estimate Line",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

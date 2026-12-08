@@ -1,0 +1,207 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "equipment_name",
+  "plate_or_serial",
+  "category",
+  "col_1",
+  "ownership",
+  "supplier",
+  "current_project",
+  "status",
+  "sec_reg",
+  "istimara_expiry",
+  "insurance_expiry",
+  "col_2",
+  "hourly_rate"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "EQP-.#####",
+   "default": "EQP-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "equipment_name",
+   "label": "Equipment Name",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "plate_or_serial",
+   "label": "Plate / Serial No.",
+   "fieldtype": "Data",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "category",
+   "label": "Category",
+   "fieldtype": "Select",
+   "options": "Excavator\nCrane\nLoader\nDump Truck\nConcrete Mixer\nGenerator\nCompactor\nLight Vehicle\nOther",
+   "default": "Excavator",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "col_1",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ownership",
+   "label": "Ownership",
+   "fieldtype": "Select",
+   "options": "Owned\nRented",
+   "default": "Owned"
+  },
+  {
+   "fieldname": "supplier",
+   "label": "Rental Supplier",
+   "fieldtype": "Link",
+   "options": "Supplier",
+   "depends_on": "eval:doc.ownership=='Rented'"
+  },
+  {
+   "fieldname": "current_project",
+   "label": "Current Project",
+   "fieldtype": "Link",
+   "options": "Project",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Available\nActive on Site\nUnder Maintenance\nOut of Service",
+   "default": "Available",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sec_reg",
+   "label": "KSA Registration & Rate",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "istimara_expiry",
+   "label": "Istimara Expiry Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "insurance_expiry",
+   "label": "Insurance Expiry Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "col_2",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hourly_rate",
+   "label": "Hourly Rate (SAR)",
+   "fieldtype": "Currency",
+   "default": "0"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 0,
+ "issingle": 0,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "TDP Construction",
+ "name": "Construction Equipment",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Projects Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Projects User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Quality Control Team",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "naming_series:",
+ "title_field": "equipment_name",
+ "search_fields": "plate_or_serial,category,current_project,status"
+}

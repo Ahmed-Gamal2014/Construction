@@ -1,0 +1,121 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "source_row",
+  "item_name",
+  "uom",
+  "contract_qty",
+  "previous_qty",
+  "current_qty",
+  "cumulative_qty",
+  "rate",
+  "previous_amount",
+  "current_amount",
+  "cumulative_amount",
+  "completion_pct",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "source_row",
+   "label": "Contract Row Ref",
+   "fieldtype": "Data",
+   "hidden": 1
+  },
+  {
+   "fieldname": "item_name",
+   "label": "Scope / Item",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "uom",
+   "label": "UOM",
+   "fieldtype": "Link",
+   "options": "UOM",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "contract_qty",
+   "label": "Contract Qty",
+   "fieldtype": "Float",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "previous_qty",
+   "label": "Previous Qty",
+   "fieldtype": "Float",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_qty",
+   "label": "Current Qty",
+   "fieldtype": "Float",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "cumulative_qty",
+   "label": "Cumulative Qty",
+   "fieldtype": "Float",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rate",
+   "label": "Rate",
+   "fieldtype": "Currency",
+   "reqd": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "previous_amount",
+   "label": "Previous Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_amount",
+   "label": "Current Amount",
+   "fieldtype": "Currency",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "cumulative_amount",
+   "label": "Cumulative Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "completion_pct",
+   "label": "Completion %",
+   "fieldtype": "Percent",
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 0,
+ "issingle": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "TDP Construction",
+ "name": "Subcontractor IPC Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0
+}

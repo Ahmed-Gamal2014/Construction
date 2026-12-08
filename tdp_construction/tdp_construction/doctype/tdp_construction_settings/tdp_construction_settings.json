@@ -1,0 +1,143 @@
+{
+ "actions": [],
+ "creation": "2026-12-08 10:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "default_company",
+  "default_vat_pct",
+  "default_vat_account",
+  "col_1",
+  "default_retention_pct",
+  "default_advance_recovery_pct",
+  "default_income_account",
+  "default_expense_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "default_company",
+   "label": "Default Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "default": "TDP",
+   "reqd": 1
+  },
+  {
+   "fieldname": "default_vat_pct",
+   "label": "Default KSA VAT (%)",
+   "fieldtype": "Percent",
+   "default": "15"
+  },
+  {
+   "fieldname": "default_vat_account",
+   "label": "Default VAT Account",
+   "fieldtype": "Link",
+   "options": "Account"
+  },
+  {
+   "fieldname": "col_1",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_retention_pct",
+   "label": "Default Retention (%)",
+   "fieldtype": "Percent",
+   "default": "10"
+  },
+  {
+   "fieldname": "default_advance_recovery_pct",
+   "label": "Default Advance Recovery (%)",
+   "fieldtype": "Percent",
+   "default": "10"
+  },
+  {
+   "fieldname": "default_income_account",
+   "label": "Default Income Account",
+   "fieldtype": "Link",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_expense_account",
+   "label": "Default Expense Account",
+   "fieldtype": "Link",
+   "options": "Account"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_submittable": 0,
+ "issingle": 1,
+ "istable": 0,
+ "links": [],
+ "modified": "2026-12-08 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "TDP Construction",
+ "name": "TDP Construction Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Projects Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Projects User",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  },
+  {
+   "role": "Accounts Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 0,
+   "submit": 0,
+   "cancel": 0,
+   "amend": 0,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
